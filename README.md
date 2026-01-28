@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'm Chad 👋
 
-<!--
-**chadmullen/chadmullen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AWS Solutions Architect specializing in cloud architecture, AI/ML, and infrastructure modernization for enterprise clients.
 
-Here are some ideas to get you started:
+## What I'm Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building AI agents and optimizing workload performance with edge services on AWS
+- Exploring generative AI so I can help others learn what's possible
+- Writing about cloud architecture at [chadmullen.com](https://chadmullen.com)
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/chadmullen)
+- [Blog](https://chadmullen.com)
+
+---
+
+When I'm not in the cloud, I'm on a bike or spending time with my family in Colorado.
